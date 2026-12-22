@@ -123,3 +123,7 @@ vidara.so##.relative.mb-5.rounded-xl.p-7.text-center
 *$removeparam=/^utm_/
 *$removeparam=fbclid
 *$removeparam=si
+
+
+!no traduce reddit
+reddit.com*$removeparam=tl
